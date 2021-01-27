@@ -3,8 +3,8 @@
 |SL.NO|QUESTION|ANSWER|
 |-----|--------|------|
 |1|TYPES OF MATERIALS USED| USER-FRIENDLY |
-|2|SIZE OF THE TOY|COMPACT, PORTABLE|
-|3|BUDGET OF THE TOY|UNDER 4,000|
+|2|SIZE OF THE CAR|COMPACT, PORTABLE|
+|3|BUDGET OF THE CAR|UNDER 4,000|
 |4|APPROPRIATE AGE TO USE THE TOY|5+|
 |5|DURATION TO COMPLETE THE TOY|2 MONTHS|
 |6|TYPE OF LAUNCHER|ADJUSTABLE, CHANGE IT'S DIRECTION|
@@ -35,29 +35,33 @@
 |5|ABLE TO CONTROL THROUGH RC OR CELL PHONE|
 
 ## PROBLEM DEFINITION VERSION 1.1:-
-Design a TOY LAUNCHER which should be portable user-friendly and should use an eco-friendly battery and be able to control by RC or cell phone
+Design a CAR LAUNCHER which should be portable user-friendly and should use an eco-friendly battery and be able to control by RC or cell phone
 
 # IDENTIFYING CLIENT CONSTRAINTS
 ### TABLE 4:Constraints Identifiyed
 |SL.NO|CONSTRAINTS|
 |-----|-----------|
 |1|MATERIALS USED|
-|2|BUDGET OF TOY|
+|2|BUDGET OF CAR|
 |3|DURATION FOR COMPLETION OF TOY|
 |4|
 
 ## PROBLEM DEFINITION VERSION 1.2:-
-The materials used should be PLASTIC and user friendly and the toy should be done within the budget 4000 in 2 months of duration to complete the toy
+The materials used should be PLASTIC and user friendly and the toy should be done within the budget of 4000 in 2 months of duration to complete the car
 
 # IDENTIFYING CLIENT FUNCTIONS
 ### TABLE 5:FUNCTIONS IDENTIFIED
 |SL.NO|FUNCTIONS|
 |-----|---------|
-|1|THE TOY SHOULD LAUNCH 4+ FEET|
+|1|THE CAR SHOULD LAUNCH 4+ FEET|
 |2|LIGHTS, SOUNDS|
 |3|LAUNCHER SHOULD BE ADJUSTABLE, MOVEABLE|
 |4|
 |5|
 
 ## PROBLEM DEFINITION VERSION 1.3:-
-The toy should launch more than 4 feet and it should include LIGHTS and SOUND and the LAUNCHER should be adjustable and change it's DIRECTION
+The car should launch more than 4 feet and it should include LIGHTS and SOUND and the LAUNCHER should be adjustable and change its DIRECTION
+
+
+
+
