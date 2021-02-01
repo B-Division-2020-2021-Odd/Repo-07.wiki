@@ -8,5 +8,6 @@
 |4|LAUNCH THE CAR 4+ FEET|
 |5|COMPLETION OF THE LAUNCH PROCESS|
 
-# FUNCTION TREE
+# FUNCTION CLUSTERING
+![](![PowerPoint Slide Show -  funtion tree @123  01-02-2021 14_00_00](https://user-images.githubusercontent.com/76761329/106433198-da482d00-6495-11eb-8ea0-0772221a361f.png))
 
