@@ -8,7 +8,7 @@ Cars are powered by various sources. Electric models are powered by small but po
   
 In both of these categories, both on-road and off-road vehicles are available. Off-road models, which are built with fully-functional off-road suspensions and a wide tire selection, can be used on various types of terrain. On-road cars, with a much less robust suspension, are limited to smooth, paved surfaces. There are also rally cars, which fall somewhere between on-road and off-road and can be driven on gravel, dirt, or other loose surfaces. In the past decade, advances in "on-road" vehicles have made their suspension as adjustable as many full-scale race cars, today.
 
-![traxxas](https://cdn.canadahobbies.ca/wp-content/uploads/2019/11/Traxxas-Maxx-with-4S-ESC-Orange-1-10-Scale-4WD-Brushless-Electric-Monster-Truck-Action.jpg)
+
 
 # WHY IT'S IMPORTANT FOR KIDS TO PLAY WITH TOY CARS
 Whether they’re our own kids or those of friends and family, many of us don’t pause to consider the role of play in children’s lives. We just take it for granted that they spend spare moments pushing toy trucks around or pretending to be dragons (or sometimes both) and while it’s fun (definitely for them, and sometimes for us) don’t assign it much significance beyond that.
