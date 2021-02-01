@@ -8,7 +8,7 @@
 |4|APPROPRIATE AGE TO USE THE TOY|5+|
 |5|DURATION TO COMPLETE THE TOY|2 MONTHS|
 |6|TYPE OF LAUNCHER|ADJUSTABLE, CHANGE IT'S DIRECTION|
-|7|BATTERY USED|RECHARGEABLE, ECO-FRIENDLY, 6VOLT|
+|7|POWER|6VOLT|
 |8|RANGE OF TOY LAUNCHER|4+ FEET|
 |9|CONTROLLER TO USE THE TOY|REMOTE OR CELL PHONE|
 |10|MAXIMUM WEIGHT OF THE TOY|LESS THAN 1.5KG|
@@ -22,20 +22,19 @@
 |2|MATERIALS USED|SHOULD BE ECO-FRIENDLY AND USER FRIENDLY|
 |3|PRICE OF THE TOY|SHOULD BE WITHIN THE BUDGET|
 |4|OTHER FEATURES|LAUNCH PAD EMPTY,|
-|5|BATTERY|RECHARGEABLE,6VOLT, AND SHOULD LAUNCH THE TOY 4+FEET|
+|5|POWER|RECHARGEABLE,6VOLT, AND SHOULD LAUNCH THE TOY 4+FEET|
 
 # IDENTIFYING CLIENT OBJECTIVES
 ### TABLE 3:Objectives Identifliyed
 |SL.NO|OBJECTIVES|
 |-----|----------|
 |1|SIZE OF THE LAUNCHER|
-|2|BATTERY USED|
 |3|APPORIATE AGE LIMIT|
 |4|TOY SHOULD BE PORTABLE|
 |5|ABLE TO CONTROL THROUGH RC OR CELL PHONE|
 
 ## PROBLEM DEFINITION VERSION 1.1:-
-Design a CAR LAUNCHER which should be portable user-friendly and should use an eco-friendly battery and be able to control by RC or cell phone
+Design a CAR LAUNCHER that should be portable user-friendly and be able to control by RC or cell phone
 
 # IDENTIFYING CLIENT CONSTRAINTS
 ### TABLE 4:Constraints Identifiyed
@@ -44,7 +43,7 @@ Design a CAR LAUNCHER which should be portable user-friendly and should use an e
 |1|MATERIALS USED|
 |2|BUDGET OF CAR|
 |3|DURATION FOR COMPLETION OF TOY|
-|4|
+
 
 ## PROBLEM DEFINITION VERSION 1.2:-
 The materials used should be PLASTIC and user friendly and the toy should be done within the budget of 4000 in 2 months of duration to complete the car
@@ -56,8 +55,6 @@ The materials used should be PLASTIC and user friendly and the toy should be don
 |1|THE CAR SHOULD LAUNCH 4+ FEET|
 |2|LIGHTS, SOUNDS|
 |3|LAUNCHER SHOULD BE ADJUSTABLE, MOVEABLE|
-|4|
-|5|
 
 ## PROBLEM DEFINITION VERSION 1.3:-
 The car should launch more than 4 feet and it should include LIGHTS and SOUND and the LAUNCHER should be adjustable and change its DIRECTION
